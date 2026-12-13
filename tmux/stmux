@@ -1,0 +1,10 @@
+#!/bin/sh
+s=tmux
+
+if ! tmux has-session -t $s 2>/dev/null; then
+  tmux new -d -s $s -n home -c ~
+  tmux neww -d -t $s:1 -n code -c /mnt/x/code
+fi
+
+tmux attach -t $s
+

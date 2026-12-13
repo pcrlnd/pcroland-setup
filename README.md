@@ -1,20 +1,52 @@
 # pcroland-setup
 
-My terminal setup.
+My terminal setup: [wsltty](https://github.com/mintty/wsltty) (mintty for WSL), tmux and zsh. Also my browser userscripts.
 
 | Folder | Contents |
 | --- | --- |
-| [`mintty`](mintty) | moe-dark color themes for [mintty](https://mintty.github.io/) |
+| [`fonts`](fonts) | FiraCode Nerd Font Mono |
+| [`mintty`](mintty) | moe-dark color themes and Apple emojis for [mintty](https://mintty.github.io/) |
+| [`tmux`](tmux) | tmux config, `stmux` session script and how to set them up |
+| [`userscripts`](userscripts) | Browser userscripts |
 | [`zsh`](zsh) | How to set up zsh with Oh My Zsh, Powerlevel10k and snippets |
 
-## mintty
+## Font
 
-- [`moe-dark.minttyrc`](mintty/moe-dark.minttyrc): background `48,48,48`
-- [`moe-dark-darker.minttyrc`](mintty/moe-dark-darker.minttyrc): same palette, background `32,32,32`
+Install [`FiraCodeNerdFontMono-Regular.ttf`](fonts/FiraCodeNerdFontMono-Regular.ttf) on Windows (right click, Install). It is from [Nerd Fonts v3.5.1](https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1), which also has the other weights in `FiraCode.zip`.
 
-To use one, copy its contents into your mintty config file (usually `~/.minttyrc`, or `%APPDATA%\wsltty\config` for wsltty).
+## wsltty
 
-Source: [pcrlnd/moe-dark.minttyrc](https://github.com/pcrlnd/moe-dark.minttyrc)
+1. Copy the themes from [`mintty`](mintty) into `%APPDATA%\wsltty\themes\`:
+   - [`moe-dark.minttyrc`](mintty/moe-dark.minttyrc): background `48,48,48`
+   - [`moe-dark-darker.minttyrc`](mintty/moe-dark-darker.minttyrc): same palette, background `32,32,32` (the one I use)
+2. Extract [`emojies.zip`](mintty/emojies.zip) into `%APPDATA%\wsltty\emojis\`, so that the images end up in `emojis\apple\`.
+3. Put this in `%APPDATA%\wsltty\config`:
+
+```ini
+Font=FiraCode Nerd Font Mono
+ThemeFile=moe-dark-darker.minttyrc
+FontHeight=10
+FontSmoothing=partial
+SuppressOSC=0,2
+Columns=180
+Rows=45
+Emojis=apple
+EmojiPlacement=full
+```
+
+4. Open a new wsltty window.
+
+Themes are from [pcrlnd/moe-dark.minttyrc](https://github.com/pcrlnd/moe-dark.minttyrc).
+
+## tmux
+
+Follow the steps in [`tmux/README.md`](tmux/README.md).
+
+## Userscripts
+
+Install them with a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
+
+- [`scroll-to-bottom.user.js`](userscripts/scroll-to-bottom.user.js): adds a button to every page that jumps to the bottom
 
 ## zsh
 
