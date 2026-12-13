@@ -1,13 +1,15 @@
 # pcroland-setup
 
-My terminal setup: [wsltty](https://github.com/mintty/wsltty) (mintty for WSL), tmux and zsh. Also my browser userscripts.
+My terminal setup: [wsltty](https://github.com/mintty/wsltty) (mintty for WSL), tmux, zsh and WeeChat. Also my mpv config and browser userscripts.
 
 | Folder | Contents |
 | --- | --- |
 | [`fonts`](fonts) | FiraCode Nerd Font Mono |
 | [`mintty`](mintty) | moe-dark color themes and Apple emojis for [mintty](https://mintty.github.io/) |
+| [`mpv`](mpv) | mpv config, key bindings and 360° video script |
 | [`tmux`](tmux) | tmux config, `stmux` session script and how to set them up |
 | [`userscripts`](userscripts) | Browser userscripts |
+| [`weechat`](weechat) | WeeChat look and buffer list, without servers and accounts |
 | [`zsh`](zsh) | How to set up zsh with Oh My Zsh, Powerlevel10k and snippets |
 
 ## Font
@@ -38,6 +40,10 @@ EmojiPlacement=full
 
 Themes are from [pcrlnd/moe-dark.minttyrc](https://github.com/pcrlnd/moe-dark.minttyrc).
 
+## mpv
+
+See [`mpv/README.md`](mpv/README.md).
+
 ## tmux
 
 Follow the steps in [`tmux/README.md`](tmux/README.md).
@@ -47,6 +53,10 @@ Follow the steps in [`tmux/README.md`](tmux/README.md).
 Install them with a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
 
 - [`scroll-to-bottom.user.js`](userscripts/scroll-to-bottom.user.js): adds a button to every page that jumps to the bottom
+
+## WeeChat
+
+Follow the steps in [`weechat/README.md`](weechat/README.md).
 
 ## zsh
 
